@@ -2,7 +2,7 @@
 # Retail Store Sales Analysis
 
 ## Video Presentation
-[YouTube Video](PASTE_YOUTUBE_LINK_HERE)
+MyCapstone Presentation --> (https://youtu.be/5IHK85SWNNE)
 
 ## Author
 Bernard N. Bezerra
