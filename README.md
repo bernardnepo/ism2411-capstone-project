@@ -13,4 +13,18 @@ Bernard N. Bezerra
 3. Which product categories have the most returns, and what is their financial impact?
 
 ## AI Disclosure
-I used ChatGPT to help translate my analytical ideas and data-cleaning decisions into Python code. It assisted me with generating code that I wasn't sure how to properly structure and organize. The business questions and data-cleaning decisions were my own.
+I used ChatGPT to help translate my analytical ideas and data-cleaning decisions into some coding I wasn't sure how to properly structure and organize. The business questions and data-cleaning decisions were my own.
+
+## How to Run
+
+Install the required packages:
+
+```bash
+pip install pandas matplotlib seaborn
+```
+
+Run the Python script:
+
+```bash
+python capstone_bernard.py
+```

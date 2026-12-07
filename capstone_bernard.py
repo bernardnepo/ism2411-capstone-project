@@ -1,8 +1,8 @@
 # ISM2411 Capstone - Retail Store Sales Analysis
 # Name: Bernard N.Bezerra
 # Date: December 6, 2026
-# AI Disclosure: I used ChatGPT to help translate my analytical ideas and data-cleaning decisions into Python code.
-# It assisted me with generating code that I wasn't sure how to properly structure and organize.
+# AI Disclosure: I used ChatGPT to help translate my analytical ideas and data-cleaning decisions into
+# some coding I wasn't sure how to properly structure and organize.
 # The business questions and data-cleaning decisions were my own.
 
 import pandas as pd
